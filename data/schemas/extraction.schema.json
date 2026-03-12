@@ -1,0 +1,70 @@
+{
+  "title": "BidCraftSprint1Extraction",
+  "type": "object",
+  "required": [
+    "procurement_type",
+    "method",
+    "project_name",
+    "department",
+    "budget_cny",
+    "delivery_days",
+    "payment_terms",
+    "acceptance_standard",
+    "warranty_months",
+    "source",
+    "missing_fields"
+  ],
+  "properties": {
+    "procurement_type": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "project_name": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "budget_cny": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "delivery_days": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "payment_terms": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "acceptance_standard": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "warranty_months": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "missing_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
